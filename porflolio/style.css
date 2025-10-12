@@ -1,0 +1,117 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f1724;
+  color: #e6eef6;
+}
+.profile-pic{
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 2px solid #0d0e10;
+  align-self: center;
+}
+header h1{
+  margin-top: 20px;
+  height: 50px;
+  width: 150px;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column; /* stacks items vertically */
+  align-items: center;    /* centers them horizontally */
+  justify-content: center; /* centers them vertically */
+  text-align: center;
+}
+
+header{
+  background: #0b1016;
+  display: flex;
+  padding: 1rem;
+  text-align: center;
+}
+
+
+nav a{
+  color: #9aa6b2;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  text-align-last: justify;
+}
+nav a:hover{
+  color: #2f9cff;
+}
+.site{
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+section{
+  margin: 2rem 0;
+}
+ul{
+  list-style-type: none;
+  padding: 0;
+}
+li{
+  background: rgba(255,255,255,0.05);
+  margin: 0.3rem 0;
+  padding: 0.4rem;
+  border-radius: 6px;
+}
+a{
+  color: #2f9cff;
+}
+#projects{
+  border: 1px solid #0b1016;
+  background-color: rgba(255,255,255,0.05);
+  width: 450px;
+  height: 200px; 
+  border-radius: 20px;
+}
+#skills+h3{
+  text-align: center;
+  padding-top: 10px;
+}
+#skills>h3{
+  text-align: center;
+  padding-top: 10px;
+}
+#projects h4{
+  text-align: center;
+  padding-top: 10px;
+  border-bottom: 2px solid #0b1016;
+  padding-bottom: 10px;
+  margin-bottom: 2px;
+  color:white ;
+}
+#projects p{
+  text-align: center;
+  padding-top: 10px;
+  margin-top: 2px;
+  color:white;
+ 
+}
+#clickble_link{
+   text-decoration: none;
+   color:inherit;
+   display: block;
+   
+}
+#Project_div{
+  display: flex;        /* makes child divs align side by side */
+  gap: 20px;            /* space between blocks */
+
+}
+article h4{
+  margin: 0;
+  padding: 10px;
+}
+footer{
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
