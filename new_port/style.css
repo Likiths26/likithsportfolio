@@ -163,7 +163,7 @@ section { padding: 100px 0; position: relative; }
   border-radius: calc(var(--radius) - 3px);
 }
 .about-stats {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px;
   max-width: 400px;
 }
 .stat-item {
