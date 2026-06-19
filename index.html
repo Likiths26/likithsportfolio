@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Likith S - Full-Stack Java Developer & Data Analyst. Portfolio showcasing projects in Spring Boot, Hibernate, and Power BI.">
+  <title>Likith S | Full-Stack Developer & Data Analyst</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Particles Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Likith S.</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <!-- <li><a href="#education">Education</a></li> -->
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span> Available for opportunities
+      </div>
+      <h1>
+        Hi, I'm <span class="gradient-text">Likith S</span>
+      </h1>
+      <p class="subtitle">Full-Stack Java Developer & Data Analyst — building robust applications with Spring Boot,
+        Hibernate, and turning data into insights with Power BI.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Who I <span class="gradient-text">Am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image"><img src="photo.png" alt="Likith S" /></div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-count="4">0</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="2">0</div>
+              <div class="stat-label">Internships</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p>I'm a BCA graduate specializing in Java backend development, building scalable, secure, and
+            high-performance web applications using <strong>Spring Boot</strong>, <strong>Hibernate</strong>, and
+            <strong>RESTful APIs</strong>.
+          </p>
+          <p>Beyond writing clean, optimized code, I bring a unique advantage: <strong>Data Analytics</strong>. My
+            experience with <strong>MySQL</strong> and <strong>Power BI</strong> allows me to work with complex
+            databases and translate raw data into actionable technical insights.</p>
+          <p>I enjoy tackling real-world development challenges and am actively seeking an entry-level <strong>Software
+              Developer</strong> / <strong>Java Engineer</strong> role where I can contribute to robust backend systems.
+          </p>
+          <div class="about-tags">
+            <span>🚀 Full-Stack Dev</span>
+            <span>📊 Data Analyst</span>
+            <span>☕ Java Enthusiast</span>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-carousel-wrapper">
+        <button class="carousel-btn prev-btn" aria-label="Previous Project">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="projects-carousel-track">
+          <!-- Project 1 (Live PGCET App) -->
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>🎓 PGCET MCA Practice App</h3>
+              <span class="project-type">AI-Powered Web App (Live)</span>
+            </div>
+            <div class="project-body">
+              <p>An AI-powered preparation platform for the Karnataka PGCET MCA exam. Generates dynamic, topic-wise
+                practice questions based on 2010–2024 patterns. Integrates advanced LLM reasoning to provide
+                step-by-step proofs, and includes progress and streak tracking.</p>
+              <div class="project-tech">
+                <span>React</span><span>Tailwind CSS</span><span>Generative AI</span><span>API
+                  Integration</span><span>Vercel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://pgcet-practice-app.vercel.app/" target="_blank"><i class="fas fa-globe"></i> Live
+                  App</a>
+                <a href="https://github.com/Likiths26" target="_blank"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 (Food Delivery) -->
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>🍕 Food Delivery Application</h3>
+              <span class="project-type">Full-Stack Web App</span>
+            </div>
+            <div class="project-body">
+              <p>A full-stack food ordering web application with Home, Restaurant, Menu, Cart, and Checkout modules
+                using
+                Spring Boot and MVC architecture. Features Hibernate (JPA) entity mapping, MySQL persistence, and
+                session-based cart with dynamic total calculation.</p>
+              <div class="project-tech">
+                <span>Java</span><span>Spring
+                  Boot</span><span>Hibernate</span><span>Thymeleaf</span><span>MySQL</span><span>Tomcat</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Likiths26" target="_blank"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 (Leave Management) -->
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>📋 Leave Management System</h3>
+              <span class="project-type">Enterprise Web App</span>
+            </div>
+            <div class="project-body">
+              <p>Web-based employee leave management system with separate employee and admin/HR modules for applying,
+                tracking, and approving leave requests. End-to-end development with CRUD operations and server-side
+                logic.
+              </p>
+              <div class="project-tech">
+                <span>Java</span><span>J2EE</span><span>JDBC</span><span>JSP</span><span>MySQL</span><span>Tomcat</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Likiths26/LEAVE_MANAGEMENT" target="_blank"><i class="fab fa-github"></i>
+                  Code</a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 4 (Tourist Guide) -->
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>🗺️ Tourist Guide Android App</h3>
+              <span class="project-type">Mobile Application</span>
+            </div>
+            <div class="project-body">
+              <p>Mobile app providing real-time navigation and location-based information for tourists in Mysuru.
+                Features
+                integrated mapping, location access, responsive UI/UX across devices, and Google Maps navigation.</p>
+              <div class="project-tech">
+                <span>Java</span><span>Android Studio</span><span>XML</span><span>Google Maps API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Likiths26/Tourist-Guide-app" target="_blank"><i class="fab fa-github"></i>
+                  Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next-btn" aria-label="Next Project">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">My Skills</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">💻</div>
+          <h3>Programming Languages</h3>
+          <div class="skill-items">
+            <span>Java</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🎨</div>
+          <h3>Frontend</h3>
+          <div class="skill-items">
+            <span>HTML5</span><span>CSS3</span><span>JSP</span><span>React</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">⚙️</div>
+          <h3>Backend & Frameworks</h3>
+          <div class="skill-items">
+            <span>Spring</span><span>Spring
+              Boot</span><span>Hibernate</span><span>J2EE</span><span>JDBC</span><span>REST API</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🗄️</div>
+          <h3>Database</h3>
+          <div class="skill-items">
+            <span>MySQL</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">📚</div>
+          <h3>Core Subjects</h3>
+          <div class="skill-items">
+            <span>OOPs</span><span>DBMS</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-icon">🛠️</div>
+          <h3>Dev Tools</h3>
+          <div class="skill-items">
+            <span>Git</span><span>Postman</span><span>Eclipse</span><span>IntelliJ IDEA</span><span>VS
+              Code</span><span>Android Studio</span><span>Power BI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Work <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2024 – Jan 2025</span>
+            <h3>Power BI Intern</h3>
+            <p class="company">RankBook</p>
+            <ul>
+              <li>Created interactive and visually engaging dashboards in Power BI to present data in a clear and
+                meaningful way.</li>
+              <li>Worked with Excel data to analyse trends and turn raw information into simple, easy-to-understand
+                insights for better decision-making.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jul 2024 – Aug 2024</span>
+            <h3>Front-End Web Development Intern</h3>
+            <p class="company">InterPe</p>
+            <ul>
+              <li>Built responsive web pages using HTML, CSS, and JavaScript to improve user experience.</li>
+              <li>Collaborated with the team to implement interactive UI components.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <!-- <section id="education">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Education</span>
+        <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <h3>Christ College Mysore</h3>
+        <p class="edu-degree">Bachelor of Computer Applications (BCA)</p>
+        <p class="edu-details">Jul 2022 – Jul 2025 · Mysuru, India</p>
+        <div class="edu-cgpa">CGPA: 8.50</div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's work together!</h3>
+          <p>I'm open to software developer and data analyst roles. Feel free to reach out — I'd love to hear from you.
+          </p>
+          <a href="mailto:likithsanju709@gmail.com" class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <div class="value">likithsanju709@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/likith-s-809624282" target="_blank" class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-item-text">
+              <div class="label">LinkedIn</div>
+              <div class="value">Likith S</div>
+            </div>
+          </a>
+          <a href="https://github.com/Likiths26" target="_blank" class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-item-text">
+              <div class="label">GitHub</div>
+              <div class="value">LikithS26</div>
+            </div>
+          </a>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm">
+          <input type="hidden" name="access_key" value="b8c703f8-e3b3-4845-8662-54ea689afbf4">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="section-container">
+      <div class="social-links">
+        <a href="https://github.com/Likiths26" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/likith-s-809624282" target="_blank" aria-label="LinkedIn"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:likithsanju709@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p>© <span id="currentYear"></span> Likith S. Crafted with ❤️</p>
+      <script>document.getElementById('currentYear').textContent = new Date().getFullYear();</script>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
